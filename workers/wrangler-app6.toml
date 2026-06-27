@@ -1,0 +1,11 @@
+name = "nextaura-app6"
+main = "app6-ce-proxy.js"
+compatibility_date = "2026-06-17"
+
+[[routes]]
+pattern = "app6.nextaura.fit"
+custom_domain = true
+
+[assets]
+directory = "../public"
+binding = "ASSETS"
